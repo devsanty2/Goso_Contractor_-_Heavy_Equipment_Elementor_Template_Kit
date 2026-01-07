@@ -1,0 +1,1182 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Goso - Contractor & Heavy Equipment Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/goso-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Form",
+            "screenshot": "screenshots\/contact-form.jpg",
+            "source": "templates\/contact-form.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Discuss Project Form",
+            "screenshot": "screenshots\/discuss-project-form.jpg",
+            "source": "templates\/discuss-project-form.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/discuss-project-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "For Rent",
+            "screenshot": "screenshots\/for-rent.jpg",
+            "source": "templates\/for-rent.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/for-rent\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Rent",
+            "screenshot": "screenshots\/single-rent.jpg",
+            "source": "templates\/single-rent.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/single-rent\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Blog",
+            "screenshot": "screenshots\/single-blog.jpg",
+            "source": "templates\/single-blog.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/single-blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/goso\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.27.5",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Ultimate Addons for Elementor Lite",
+            "version": "2.2.0",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.9.3",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "The Plus Addons for Elementor",
+            "version": "6.2.1",
+            "file": "the-plus-addons-for-elementor-page-builder\/theplus_elementor_addon.php",
+            "author": "POSIMYTH"
+        }
+    ],
+    "images": [
+        {
+            "filename": "logo1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/logo1.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 1491,
+            "dimensions": [
+                127,
+                36
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img1.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 25823,
+            "dimensions": [
+                762,
+                454
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img2.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 29495,
+            "dimensions": [
+                366,
+                218
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ava1.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/ava1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 5740,
+            "dimensions": [
+                62,
+                62
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img3.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img3-800x288.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 75433,
+            "dimensions": [
+                1260,
+                454
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img4.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img4-800x288.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 137902,
+            "dimensions": [
+                1260,
+                454
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "elm1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/elm1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 11673,
+            "dimensions": [
+                300,
+                249
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent1.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 67986,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent2.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 82988,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent3.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 103228,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent4.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                },
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 83254,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent5.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 89736,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent6.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                },
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 67845,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img5.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 37268,
+            "dimensions": [
+                329,
+                414
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img6-rev1.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img6-rev1-800x302.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 140323,
+            "dimensions": [
+                1260,
+                475
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img7.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 94758,
+            "dimensions": [
+                358,
+                483
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/icon1.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3542,
+            "dimensions": [
+                64,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "elm2.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/elm2.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 4107,
+            "dimensions": [
+                156,
+                205
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon2.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/icon2.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 4560,
+            "dimensions": [
+                64,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "elm3.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/elm3.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 4052,
+            "dimensions": [
+                168,
+                189
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "elm4.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/elm4.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 8311,
+            "dimensions": [
+                223,
+                255
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon3.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/icon3.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3445,
+            "dimensions": [
+                64,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "elm5.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/elm5.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3689,
+            "dimensions": [
+                106,
+                136
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon4.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/icon4.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3245,
+            "dimensions": [
+                64,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img8.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 30671,
+            "dimensions": [
+                595,
+                326
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img9.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 29508,
+            "dimensions": [
+                595,
+                326
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img10.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img10.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 26067,
+            "dimensions": [
+                385,
+                467
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/young-technician-with-toolbelt-on-his-waist-crossi-6FW7AJB"
+        },
+        {
+            "filename": "img11.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img11.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 18853,
+            "dimensions": [
+                384,
+                467
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/in-warm-jacket-male-worker-in-blue-uniform-standin-ECT848E"
+        },
+        {
+            "filename": "img12.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img12.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 14565,
+            "dimensions": [
+                385,
+                467
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/confident-worker-F6KHEYH"
+        },
+        {
+            "filename": "img13.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img13.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 18356,
+            "dimensions": [
+                385,
+                467
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/pretty-young-cross-armed-female-engineer-in-blue-w-VJE33N2"
+        },
+        {
+            "filename": "img14.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img14.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 16398,
+            "dimensions": [
+                384,
+                467
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/construction-worker-with-fluorescent-vest-G8TMDS3"
+        },
+        {
+            "filename": "img15.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img15.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 15040,
+            "dimensions": [
+                385,
+                467
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/young-engineer-with-helmet-and-blue-print-6AK6EA7"
+        },
+        {
+            "filename": "rent7.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 102442,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent8.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                },
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 92634,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent9.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 78699,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent10.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent10.jpg",
+            "templates": [
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 89204,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent11.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent11.jpg",
+            "templates": [
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 59283,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "rent12.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/rent12.jpg",
+            "templates": [
+                {
+                    "source": "templates\/for-rent.json",
+                    "name": "For Rent"
+                }
+            ],
+            "filesize": 51590,
+            "dimensions": [
+                404,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "single-rent.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/single-rent.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 36801,
+            "dimensions": [
+                795,
+                511
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img17.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img17.png",
+            "templates": [
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 104184,
+            "dimensions": [
+                390,
+                428
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img18.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img18.png",
+            "templates": [
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 118129,
+            "dimensions": [
+                390,
+                428
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img19.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img19.png",
+            "templates": [
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 79857,
+            "dimensions": [
+                390,
+                428
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img20.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img20.png",
+            "templates": [
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 87437,
+            "dimensions": [
+                390,
+                428
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img21.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img21.png",
+            "templates": [
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 112373,
+            "dimensions": [
+                390,
+                428
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img22.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img22.png",
+            "templates": [
+                {
+                    "source": "templates\/single-rent.json",
+                    "name": "Single Rent"
+                }
+            ],
+            "filesize": 102146,
+            "dimensions": [
+                390,
+                428
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "female-construction-engineer-architect-with-a-blu-2025-01-10-05-30-28-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/female-construction-engineer-architect-with-a-blu-2025-01-10-05-30-28-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 57004,
+            "dimensions": [
+                450,
+                569
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/female-construction-engineer-architect-with-a-blue-996YCEZ"
+        },
+        {
+            "filename": "ava2.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/ava2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 8979,
+            "dimensions": [
+                85,
+                85
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon5.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/icon5.png",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 1095,
+            "dimensions": [
+                32,
+                32
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "img16.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/goso\/wp-content\/uploads\/2025\/02\/img16.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 115172,
+            "dimensions": [
+                358,
+                483
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        }
+    ]
+}
